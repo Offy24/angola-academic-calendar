@@ -1,0 +1,66 @@
+{
+  "country": "AO",
+  "academic_year": "2026/2027",
+  "legal_basis": "Decreto Executivo n.º 135/26, Anexo I",
+  "source_url": "https://angolex.com/paginas/decreto-executivo/calendario-do-ano-academico-2026a2027a-das-instituicoes-de-ensino-superior-135a-26a.html",
+  "disclaimer": {
+    "en": "Always confirm exact dates with your university or faculty.",
+    "pt-AO": "Confirma sempre as datas exatas na tua faculdade."
+  },
+  "events": [
+    {
+      "id": "access_exams_public_2026",
+      "category": "access_exam",
+      "institution_type": "public",
+      "start_date": "2026-08-24",
+      "end_date": "2026-08-28",
+      "title_pt": "Exames de Acesso — Instituições Públicas",
+      "title_en": "Higher Education Access Exams — Public Institutions"
+    },
+    {
+      "id": "access_exams_private_2026",
+      "category": "access_exam",
+      "institution_type": "private",
+      "start_date": "2026-09-14",
+      "end_date": "2026-09-18",
+      "title_pt": "Exames de Acesso — Instituições Privadas",
+      "title_en": "Higher Education Access Exams — Private Institutions"
+    },
+    {
+      "id": "year_end_break_end_2027",
+      "category": "break",
+      "institution_type": "all",
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-01",
+      "title_pt": "Fim da Pausa Pedagógica de Fim de Ano",
+      "title_en": "End of Year-End Academic Break"
+    },
+    {
+      "id": "semester_1_classes_jan_2027",
+      "category": "classes",
+      "institution_type": "all",
+      "start_date": "2027-01-04",
+      "end_date": "2027-01-22",
+      "title_pt": "Aulas do 1.º Semestre (fecho antes dos exames)",
+      "title_en": "1st Semester Classes (final period before exams)"
+    },
+    {
+      "id": "semester_1_exams_2027",
+      "category": "exam",
+      "institution_type": "all",
+      "start_date": "2027-01-25",
+      "end_date": "2027-02-26",
+      "title_pt": "Exames do 1.º Semestre (época normal e recurso)",
+      "title_en": "1st Semester Exams (regular and appeal periods)"
+    },
+    {
+      "id": "semester_2_start_2027",
+      "category": "classes",
+      "institution_type": "all",
+      "start_date": "2027-03-08",
+      "end_date": "2027-03-08",
+      "title_pt": "Início das Aulas do 2.º Semestre",
+      "title_en": "Start of 2nd Semester Classes"
+    }
+  ]
+}

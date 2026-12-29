@@ -1,0 +1,16 @@
+{
+  "name": "angola-academic-calendar",
+  "version": "1.0.0",
+  "description": "Structured dataset and helpers for Angola's 2026/2027 Higher Education Academic Calendar (Decreto Executivo n.º 135/26).",
+  "type": "module",
+  "main": "./ts/index.ts",
+  "license": "MIT",
+  "author": "Orlando Fortuna",
+  "keywords": [
+    "angola",
+    "academic-calendar",
+    "higher-education",
+    "edtech",
+    "luanda"
+  ]
+}

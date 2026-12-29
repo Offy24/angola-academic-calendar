@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test-python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run Python unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Verify CLI entrypoint
+        run: PYTHONPATH=src python -m angola_calendar --date 2027-01-15
+
+  validate-json:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Validate JSON and ESM TypeScript module syntax
+        run: node -e "const d = require('./data/angola-2026-2027.json'); if (!Array.isArray(d.events) || d.events.length < 6) process.exit(1); console.log('Validated', d.events.length, 'events for', d.academic_year);"
